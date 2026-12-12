@@ -1,57 +1,66 @@
-<div align="center">  
-  <h3>👋 I'm Mohamed Ashraf, a Data Science Student & Aspiring AI Engineer</h3>  
-</div>  
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=10104a&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Mohamed+Ashraf;Data+Science+Student+%26+Aspiring+AI+Engineer;Building+Stateful+Multi-Agent+Systems" alt="Typing SVG" />
+</div>
 
 <div align="center">
-  <img src="https://i.ibb.co/9H7658rG/github.jpg" height="350px" width="85%" />
-</div>  
+  <img src="https://i.ibb.co/9H7658rG/github.jpg" alt="Profile banner" width="85%" style="border-radius: 20px;" />
+</div>
+
+<br />
+
+### 🧑‍💻 Current Focus
+
+* **Agentic Pipelines:** Building stateful, multi-agent workflows with **LangGraph**.
+* **ML/DS Integration:** Turning trained models and data pipelines into reliable agent tools.
+
 
 ---
-
-### 🧑‍💻 Current Focus: 
-
--  **Data Foundation:** Building data pipelines and managing schemas with **PostgreSQL**.
--  **Model Development:** Training **Deep Learning** models.
-- **Integration:** Learning to deploy these models efficiently.
----
-
-<h3 align="left">🛠️ My Skill Set</h3>
+### 🛠️ Tech Stack
 <div align="center">
-  <img src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="python" height="50" style="margin: 0 10px;" />
-  
- <img src="https://avatars.githubusercontent.com/u/17349883?s=280&v=4" alt="scikitlearn" height="50" style="margin: 0 10px;" />
 
- 
-  <img src="https://profilinator.rishav.dev/skills-assets/pytorch-icon.svg" alt="pytorch" height="50" style="margin: 0 10px;" />
+<table>
+  <tbody>
+    <tr>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=py&theme=light" height="44" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=sklearn&theme=light" height="44" alt="Scikit-Learn" title="Scikit-Learn" />&nbsp;&nbsp;&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=pytorch&theme=light" height="44" alt="PyTorch" title="PyTorch" />&nbsp;&nbsp;&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=postgres&theme=light" height="44" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;&nbsp;&nbsp;
+        <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" height="44" alt="Hugging Face" title="Hugging Face" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="https://cdn.simpleicons.org/langgraph/1C3C3C/FFFFFF" height="38" alt="LangGraph" title="LangGraph" />&nbsp;&nbsp;&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=docker&theme=light" height="44" alt="Docker" title="Docker" />&nbsp;&nbsp;&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=git&theme=light" height="44" alt="Git" title="Git"/>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Sql_data_base_with_logo.png" alt="SQL" height="50" style="margin: 0 10px;" />
-  <img src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" style="margin: 0 10px;" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg" alt="PostgreSQL" height="50" style="margin: 0 10px;" />
-  <img src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="docker" height="50" style="margin: 0 10px;" />
-
-  <img src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="git" height="50" style="margin: 0 10px;" />
 </div>
 
 ---
-### 🌐 Feel Free to Reach Me Via
-#### 
-<div align="center">  
-  <a href="https://linkedin.com/in/mohamedachrvf" target="_blank">
-    <img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>  
 
-   <a href="https://www.kaggle.com/mohamedashraf2005" target="_blank">
-    <img src="https://img.shields.io/badge/kaggle-%2344BAE8.svg?&style=for-the-badge&logo=kaggle&logoColor=white" alt="kaggle" />
-  </a>  
 
-  <a href="https://stackoverflow.com/users/15385149" target="_blank">
-    <img src="https://img.shields.io/badge/stackoverflow-%23F28032.svg?&style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" />
-  </a>  
+### 🌐 Reach Me
 
-</div>  
-
----
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=mohamedasharf2005&&style=flat-square" alt="Profile Views" />
-</div>  
- 
+
+  <a href="https://linkedin.com/in/mohamedachrvf" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>&nbsp;
+  <a href="https://www.kaggle.com/mohamedashraf2005" target="_blank">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  </a>&nbsp;
+  <a href="https://stackoverflow.com/users/15385149" target="_blank">
+    <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Mohamedasharf2005&style=flat-square&color=38BDF8" alt="Profile Views" />
+</div>
